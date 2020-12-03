@@ -1,1 +1,1 @@
-![Wisdom Enigma ](https://raw.githubusercontent.com/ali2210/WizDwarf/master/images/logo.png)
+![WizDwarfs](https://raw.githubusercontent.com/ali2210/WizDwarf/master/images/logo.png)
