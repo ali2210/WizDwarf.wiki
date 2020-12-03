@@ -11,5 +11,4 @@ Cloud computing and molecular interaction is an awesome topic. [From Below to ab
  ### Contribution  [ charges per service & instance]
              1. Application development           
              2. Infrastructure and technologies 
-  contact @ alideveloper95@protonmail.com or alideveloper95@gmail.com
-  fb @ [facebook](https://www.facebook.com/wizenigmaMOLECULAR/?ref=py_c)
+ 
