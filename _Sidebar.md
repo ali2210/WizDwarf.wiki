@@ -5,7 +5,7 @@
  # About Us
 
 
-* [@CONTACT-ME](AliMatrixCode@protonmail.com) 
-*  fb @ [facebook](https://www.facebook.com/wizenigmaMOLECULAR/?ref=py_c)
-* tweet @[twitter](https://twitter.com/DwarfWiz)
-* patreon[Ideas](https://www.patreon.com/EnigmaSoft)
+*       @[CONTACT-us](AliMatrixCode@protonmail.com) 
+*  FB   @[facebook](https://www.facebook.com/wizenigmaMOLECULAR/?ref=py_c)
+* Tweet @[twitter](https://twitter.com/DwarfWiz)
+*       @[Patreon](https://www.patreon.com/EnigmaSoft)
