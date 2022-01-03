@@ -1,11 +1,12 @@
 Welcome to the WizDwarf wiki!
          
 
-         **Content-Wiki-pages**
-             > https://github.com/ali2210/WizDwarf/wiki/Contributors
-             > https://github.com/ali2210/WizDwarf/wiki/Raise-Issue-be-a-part-of-revolution-or-rebels
-             > https://github.com/ali2210/WizDwarf/wiki/Tools-Requirement-for-testing-purpose
-             > https://github.com/ali2210/WizDwarf/wiki/Whiterpapers  
-         
-         **_Sponsor our project_** 
+         **Codespace**
+                 
+                  1. [Minimum Edit Distance](https://www.educative.io/edpresso/the-levenshtein-distance-algorithm)
+                  2. [ECDSA](https://en.bitcoin.it/wiki/Elliptic_Curve_Digital_Signature_Algorithm)
+                  3. [C25519](https://en.wikipedia.org/wiki/Curve25519)
+                  4.
+
+
 
